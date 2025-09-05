@@ -1,0 +1,29 @@
+{
+  "name": "ai-social-media-platform",
+  "version": "1.0.0",
+  "description": "Modern social media platform with AI features using MERN stack",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-server": "cd server && npm install",
+    "install-client": "cd client && npm install",
+    "install-all": "npm run install-server && npm run install-client",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "social-media",
+    "mern",
+    "ai",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "AI Social Media Platform",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
